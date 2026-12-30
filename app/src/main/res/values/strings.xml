@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ma Coiffeuse</string>
+    <string name="brand_header">Ma Coiffeuse à Domicile</string>
+    <string name="brand_subtitle">Beauté &amp; Bien-être près de chez vous</string>
+    <string name="demo_badge">Démo</string>
+    <string name="demo_banner_hint">Données fictives · Sans paiement ni envoi réel</string>
+    <string name="view_client">Cliente</string>
+    <string name="view_stylist">Coiffeuse</string>
+    <string name="same_sector_badge">Déjà dans votre secteur ce jour-là</string>
+</resources>

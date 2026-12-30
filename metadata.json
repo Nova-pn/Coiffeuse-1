@@ -1,0 +1,6 @@
+{
+  "name": "Ma Coiffeuse",
+  "description": "Maquette cliquable de réservation et de suivi pour une coiffeuse à domicile autour de Nantes (Saint-Herblain, Nantes, Couëron, Indre).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
