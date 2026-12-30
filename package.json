@@ -1,0 +1,10 @@
+{
+  "name": "ma-coiffeuse-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maquette web cliquable (données fictives en mémoire, sans base de données ni Prisma) pour une coiffeuse à domicile autour de Nantes.",
+  "scripts": {
+    "build": "echo \"Static demo ready in public/\"",
+    "start": "echo \"Serve the public/ directory\""
+  }
+}
